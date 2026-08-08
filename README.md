@@ -47,6 +47,7 @@ Here is the folder structure of this app.
 ```bash
 space-portfolio/
   |- app/
+    |-- admin/
     |-- apple-icon.png
     |-- favicon.ico
     |-- globals.css
@@ -55,18 +56,29 @@ space-portfolio/
     |-- layout.tsx
     |-- page.tsx
   |- components/
+    |-- admin/
     |-- main/
     |-- sub/
   |- config/
+    |-- content-data.json
     |-- index.ts
   |- constants/
+    |-- default-content.ts
     |-- index.ts
+  |- context/
+    |-- auth-context.tsx
+    |-- content-context.tsx
   |- lib/
+    |-- api-service.ts
+    |-- firebase.ts
     |-- motion.ts
     |-- utils.ts
   |- public/
+  |- types/
+    |-- content.ts
   |- .eslintrc.json
   |- .gitignore
+  |- 1786120133502.jpeg
   |- eslint.config.mjs
   |- netlify.toml
   |- next.config.js
@@ -127,6 +139,7 @@ Useful resources and dependencies that are used in Space Portfolio.
 - [clsx](https://www.npmjs.com/package/clsx): ^2.1.1
 - [eslint](https://www.npmjs.com/package/eslint): ^10.8.0
 - [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 16.2.12
+- [firebase](https://www.npmjs.com/package/firebase): ^12.17.1
 - [framer-motion](https://www.npmjs.com/package/framer-motion): ^12.43.0
 - [next](https://www.npmjs.com/package/next): 16.2.12
 - [postcss](https://www.npmjs.com/package/postcss): ^8
